@@ -1,12 +1,13 @@
 import React from "react";
 import { Link } from "wouter";
+import config from "@/config";
 
 export default function DashboardLayout({ children, title }: { children: React.ReactNode, title: string }) {
   return (
     <div className="min-h-screen flex bg-background">
       <aside className="w-64 border-r border-border bg-card flex flex-col hidden md:flex">
         <div className="p-6 border-b border-border">
-          <h1 className="text-xl font-serif text-primary">BarberBook</h1>
+          <h1 className="text-xl font-serif text-primary">{config.shopName}</h1>
           <p className="text-xs text-muted-foreground uppercase tracking-wider mt-1">Dashboard</p>
         </div>
         <nav className="flex-1 p-4 flex flex-col gap-2">

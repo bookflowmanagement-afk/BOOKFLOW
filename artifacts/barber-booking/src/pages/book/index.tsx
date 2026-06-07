@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "wouter";
+import config from "@/config";
 
 export default function BookingWizard() {
   const [step, setStep] = useState(1);
@@ -7,7 +8,7 @@ export default function BookingWizard() {
   return (
     <div className="min-h-screen bg-background flex flex-col">
       <header className="border-b border-border py-4 px-8 text-center bg-card">
-        <Link href="/" className="text-2xl font-serif text-primary inline-block">BarberBook</Link>
+        <Link href="/" className="text-2xl font-serif text-primary inline-block">{config.shopName}</Link>
       </header>
 
       <main className="flex-1 flex flex-col items-center p-8">
