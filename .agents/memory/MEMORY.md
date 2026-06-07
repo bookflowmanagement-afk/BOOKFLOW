@@ -1,0 +1,1 @@
+- [OpenAPI params collision fix](openapi-params-collision.md) — endpoints with BOTH path+query params cause TS2308 in api-zod; fix by removing query param or renaming operationId.
